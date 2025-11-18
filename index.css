@@ -1,0 +1,144 @@
+body {
+    color: white;
+    background-color: black;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+ ul {
+    display: flex;
+    justify-content: space-between;
+    list-style-type: none;
+    align-items: center;
+    padding: 16px;
+ }
+
+ a {
+    color: white;
+    text-decoration: none;
+ }
+
+img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 4px solid #fff;
+
+}
+
+.center {
+    text-align: center;
+}
+
+footer img{
+     width: 40px;
+     height: 40px;
+}
+  
+footer {
+    display: flex;
+    justify-content: center;
+}
+
+footer a {
+    margin: 20px;
+    text-align: center;
+}
+ 
+footer p {
+    margin-top: 2px;
+}
+
+.container {
+    padding: 0px 50px;
+}
+
+nav a:hover{
+    color: #5BBE42;
+}
+
+.projetos {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.card {
+    background: #fff;
+    padding: 20px;
+    border-radius: 12px;
+    width: 280px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.card h2 {
+    margin-bottom: 10px;
+}
+
+
+/* index.css */
+body {
+  background-image: url("img/fundo.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed; /* opcional: efeito parallax */
+  background-color: #000; /* cor de fallback enquanto carrega */
+}
+
+/*OBS:ISSO DE CIMA DO INDEX.CSS ATE AQUI É O FUNDO DO SITE*/
+
+
+.contato-container {
+    max-width: 600px;
+    margin: 50px auto;
+    padding: 20px;
+    background: rgba(0,0,0,0.2);
+    border-radius: 10px;
+    backdrop-filter: blur(5px);
+}
+
+.contato-container h1 {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.contato-container a {
+    color: #00aaff;
+    text-decoration: none;
+}
+
+.contato-container a:hover {
+    text-decoration: underline;
+}
+
+.contato-container {
+    width: 100%;
+    height: 100vh; /* ocupa a tela inteira */
+    display: flex;
+    flex-direction: column;
+    justify-content: center; /* centro vertical */
+    align-items: center;     /* centro horizontal */
+
+    background: rgba(0, 0, 0, 0.2);
+    border-radius: 10px;
+    backdrop-filter: blur(5px);
+
+    text-align: center; /* centraliza o texto */
+}
+
+.contato-container h1 {
+    margin-bottom: 20px;
+}
+
+.contato-container a {
+    color: #00aaff;
+    text-decoration: none;
+    font-size: 18px;
+}
+
+.contato-container a:hover {
+    text-decoration: underline;
+}
+
+/*ISSO DO CONTATO É DA CATEGORIA CONTATO isso acima e apenas pra deixar bonito*/
